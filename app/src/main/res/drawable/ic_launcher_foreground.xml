@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered terminal icon (66dp safe zone) -->
+    <path
+        android:fillColor="#4fc3ff"
+        android:pathData="M30,35l20,15l-20,15v-6l12,-9l-12,-9z M52,60h24v4h-24z" />
+</vector>

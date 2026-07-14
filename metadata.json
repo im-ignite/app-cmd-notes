@@ -1,0 +1,6 @@
+{
+  "name": "CmdNotes",
+  "description": "A clean, modern PowerShell and command line notebook with AI-powered titles and usage insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
